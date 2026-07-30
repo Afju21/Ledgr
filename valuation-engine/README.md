@@ -1,11 +1,16 @@
 # ValuationEngine
 
-One-command financial valuation: type a ticker, get a DCF, an LBO screen, and
-trading comps — plus a triangulated verdict — printed as a rich terminal report.
+[![tests](https://github.com/Afju21/Ledgr/actions/workflows/ci.yml/badge.svg)](https://github.com/Afju21/Ledgr/actions/workflows/ci.yml)
+
+One-command financial valuation: type a ticker, get a DCF (with Monte Carlo
+uncertainty bands), an LBO screen, trading comps, a banker-style football
+field, and a triangulated verdict — printed as a rich terminal report.
 
 ```bash
 python valuate.py AAPL
 ```
+
+![Demo: python valuate.py AAPL](docs/demo.svg)
 
 ## Install
 
@@ -67,20 +72,33 @@ EV/Revenue, P/E, and FCF yield for each peer; the peer medians are applied to
 the target's TTM metrics for implied valuations, with the target highlighted
 in the table.
 
+**Monte Carlo** — 4,000 draws (configurable via `--mc`, `--mc 0` to disable)
+resampling the drivers that matter: starting growth ±3pts, EBITDA margin
+±2pts, WACC ±1pt, exit multiple ±15%, terminal growth ±50bps (1σ each). The
+report shows the implied-price distribution as a terminal histogram with
+P5/P25/median/P75/P95 and a headline **P(undervalued)** — the fraction of
+draws where the implied price beats the market.
+
+**Football field** — every method's implied-price range on one chart (DCF
+sensitivity span, comps multiple span, Monte Carlo P5–P95) with the current
+price overlaid, so you can see at a glance where the market sits relative to
+every model.
+
 **Verdict** — the DCF and comps implied prices are triangulated into a range
 and a call: UNDERVALUED / FAIRLY VALUED / OVERVALUED (±15% margin-of-safety
 threshold), with the LBO verdict shown as a separate screen.
 
 ## Example output
 
-Running `python valuate.py AAPL` prints, in order: a cyan header panel with
-price, market cap, EV, beta and TTM metrics; the shared operating forecast
-table (revenue, EBITDA, EBIT, NOPAT, D&A, CapEx, ΔNWC, unlevered FCF with
-growth rates); the DCF block with WACC build-up, both terminal values, implied
-share price vs. current (green when undervalued, red when overvalued) and the
-5x5 sensitivity grid; the LBO sources & uses, year-by-year debt schedule and
-IRR/MOIC verdict; the comps table with the target row highlighted; and finally
-a color-coded VERDICT panel with the implied price range and margin of safety.
+See the demo above (regenerate it any time with
+`python scripts/render_demo.py AAPL`). The report prints, in order: a header
+panel with price, market cap, EV, beta and TTM metrics; the shared operating
+forecast table; the DCF block with WACC build-up, both terminal values,
+implied share price vs. current and the 5x5 sensitivity grid; the Monte Carlo
+histogram with percentile bands and P(undervalued); the LBO sources & uses,
+year-by-year debt schedule and IRR/MOIC verdict; the comps table with the
+target row highlighted; the football field; and a color-coded VERDICT panel
+with the implied price range and margin of safety.
 
 ## Tests
 
@@ -97,11 +115,12 @@ python -m pytest tests/ -q
 valuate.py   CLI entry point and orchestration
 data.py      yfinance pulls, normalization, estimation flags, 24h JSON cache
 sectors.py   hardcoded sector medians (EV/EBITDA, margins) and peer maps
-dcf.py       shared operating forecast, WACC, DCF valuation + sensitivity
+dcf.py       shared operating forecast, WACC, DCF + sensitivity + Monte Carlo
 lbo.py       sources & uses, debt schedule, IRR/MOIC + sensitivity
 comps.py     peer multiples, medians, implied valuations
 report.py    rich terminal rendering and verdict triangulation
 excel.py     --export workbook (openpyxl, live formulas where practical)
+scripts/     render_demo.py — regenerates docs/demo.svg from a live run
 ```
 
 All model inputs live in dataclasses (`ForecastAssumptions`, `LBOAssumptions`)

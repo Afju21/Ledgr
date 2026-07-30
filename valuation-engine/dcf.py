@@ -6,7 +6,8 @@ price the same underlying business plan.
 from __future__ import annotations
 
 import math
-from dataclasses import dataclass, field
+import random
+from dataclasses import dataclass, field, replace
 from typing import Dict, List, Optional, Tuple
 
 from data import TTM, CompanySnapshot
@@ -294,3 +295,77 @@ def run_dcf(snap: CompanySnapshot,
         implied_price=implied, current_price=snap.price, upside=upside,
         sensitivity={"wacc_axis": wacc_axis, "growth_axis": g_axis, "grid": grid},
     )
+
+
+# ---------------------------------------------------------------------------
+# Monte Carlo
+# ---------------------------------------------------------------------------
+
+@dataclass
+class MonteCarloResult:
+    draws: int
+    p5: float
+    p25: float
+    p50: float
+    p75: float
+    p95: float
+    mean: float
+    prob_undervalued: float          # P(implied > current price)
+    histogram: List[int]             # bucket counts across [p5, p95]
+    hist_lo: float
+    hist_hi: float
+    seed: int
+
+
+def _percentile(sorted_vals: List[float], q: float) -> float:
+    """Linear-interpolated percentile on pre-sorted values, q in [0, 1]."""
+    if not sorted_vals:
+        return float("nan")
+    idx = q * (len(sorted_vals) - 1)
+    lo = int(math.floor(idx))
+    hi = min(lo + 1, len(sorted_vals) - 1)
+    return sorted_vals[lo] + (sorted_vals[hi] - sorted_vals[lo]) * (idx - lo)
+
+
+def run_monte_carlo(snap: CompanySnapshot, base: DCFResult,
+                    draws: int = 4000, seed: int = 7,
+                    buckets: int = 40) -> MonteCarloResult:
+    """Resample the four drivers that matter — starting growth, EBITDA margin,
+    WACC, and terminal assumptions — and reprice the DCF on each draw.
+
+    Spreads are deliberately simple and stated: growth ±3pts, margin ±2pts,
+    WACC ±1pt, exit multiple ±15%, terminal g ±50bps (all 1 std dev).
+    """
+    rng = random.Random(seed)
+    a0, w = base.assumptions, base.wacc_inputs
+    prices: List[float] = []
+    for _ in range(draws):
+        a = replace(
+            a0,
+            start_growth=rng.gauss(a0.start_growth or 0.0, 0.03),
+            ebitda_margin=max(0.01, rng.gauss(a0.ebitda_margin or 0.10, 0.02)),
+        )
+        wacc = min(0.18, max(0.05, rng.gauss(w.wacc, 0.01)))
+        g = min(wacc - 0.005,
+                max(0.0, rng.gauss(a0.terminal_growth, 0.005)))
+        xm = max(2.0, rng.gauss(base.exit_multiple, base.exit_multiple * 0.15))
+        forecast = build_forecast(snap, a)
+        pv, _, _, ptg, ptx = _value_at(forecast, wacc, g, xm)
+        eq = pv + (ptg + ptx) / 2 - snap.net_debt
+        if snap.shares:
+            prices.append(eq / snap.shares)
+
+    prices.sort()
+    p5, p95 = _percentile(prices, 0.05), _percentile(prices, 0.95)
+    hist = [0] * buckets
+    if p95 > p5:
+        for p in prices:
+            if p5 <= p <= p95:
+                hist[min(buckets - 1, int((p - p5) / (p95 - p5) * buckets))] += 1
+    under = sum(1 for p in prices if p > snap.price) / len(prices) if prices else 0.0
+    return MonteCarloResult(
+        draws=len(prices), p5=p5, p25=_percentile(prices, 0.25),
+        p50=_percentile(prices, 0.50), p75=_percentile(prices, 0.75),
+        p95=p95, mean=sum(prices) / len(prices) if prices else float("nan"),
+        prob_undervalued=under, histogram=hist, hist_lo=p5, hist_hi=p95,
+        seed=seed)

@@ -11,7 +11,7 @@ from rich.text import Text
 
 from comps import MULTIPLE_LABELS, CompsResult
 from data import TTM, CompanySnapshot
-from dcf import DCFResult
+from dcf import DCFResult, MonteCarloResult
 from lbo import LBOResult
 
 console = Console()
@@ -263,6 +263,99 @@ def print_comps(comps: CompsResult, snap: CompanySnapshot) -> None:
                    Text(px(comps.implied_price), style="bold"),
                    _updown(comps.upside))
     console.print(iv)
+
+
+def print_monte_carlo(mc: MonteCarloResult, snap: CompanySnapshot) -> None:
+    console.rule("[bold cyan]Monte Carlo — DCF under uncertainty")
+    console.print(f"[dim]{mc.draws:,} draws (seed {mc.seed}); resampling "
+                  "growth ±3pts, margin ±2pts, WACC ±1pt, exit multiple ±15%, "
+                  "terminal g ±50bps (1σ each)[/dim]")
+
+    peak = max(mc.histogram) or 1
+    blocks = " ▁▂▃▄▅▆▇█"
+    bar = "".join(blocks[round(h / peak * 8)] for h in mc.histogram)
+    # Mark where the current price falls inside the P5–P95 band.
+    marker_line = " " * len(bar)
+    if mc.hist_hi > mc.hist_lo and mc.hist_lo <= snap.price <= mc.hist_hi:
+        pos = int((snap.price - mc.hist_lo) / (mc.hist_hi - mc.hist_lo)
+                  * (len(bar) - 1))
+        marker_line = " " * pos + "▲"
+    console.print(Text(bar, style="cyan"))
+    if marker_line.strip():
+        console.print(Text(marker_line, style="bold red") +
+                      Text(" current price", style="dim"))
+    console.print(f"[dim]{px(mc.hist_lo)}" +
+                  " " * max(1, len(bar) - len(px(mc.hist_lo))
+                            - len(px(mc.hist_hi))) + f"{px(mc.hist_hi)}[/dim]")
+
+    t = Table(show_header=True, header_style="bold", box=box.SIMPLE)
+    for col in ("P5", "P25", "Median", "P75", "P95", "Mean",
+                "P(undervalued)"):
+        t.add_column(col, justify="right")
+    prob_style = ("bold green" if mc.prob_undervalued > 0.6
+                  else "bold red" if mc.prob_undervalued < 0.4
+                  else "bold yellow")
+    t.add_row(px(mc.p5), px(mc.p25), px(mc.p50), px(mc.p75), px(mc.p95),
+              px(mc.mean), Text(pct(mc.prob_undervalued), style=prob_style))
+    console.print(t)
+
+
+def print_football_field(snap: CompanySnapshot, dcf: Optional[DCFResult],
+                         comps: Optional[CompsResult],
+                         mc: Optional[MonteCarloResult]) -> None:
+    """Banker-style football field: one price range bar per method."""
+    ranges: List[tuple] = []   # (label, lo, hi, mid)
+    if dcf is not None:
+        sens = [v for row in dcf.sensitivity["grid"] for v in row
+                if v is not None and v > 0]
+        if sens:
+            ranges.append(("DCF (sensitivity)", min(sens), max(sens),
+                           dcf.implied_price))
+    if comps is not None:
+        ps = [v.implied_price for v in comps.implied
+              if v.implied_price and v.implied_price > 0]
+        if ps:
+            ranges.append(("Comps (multiples)", min(ps), max(ps),
+                           comps.implied_price))
+    if mc is not None and mc.p95 > mc.p5:
+        ranges.append(("Monte Carlo (P5–P95)", mc.p5, mc.p95, mc.p50))
+    if not ranges:
+        return
+
+    console.rule("[bold cyan]Football Field — implied share price by method")
+    lo = min(min(r[1] for r in ranges), snap.price) * 0.92
+    hi = max(max(r[2] for r in ranges), snap.price) * 1.05
+    width = 36
+
+    def col(v: float) -> int:
+        return max(0, min(width - 1, int((v - lo) / (hi - lo) * (width - 1))))
+
+    price_col = col(snap.price)
+    for label, rlo, rhi, rmid in ranges:
+        c0, c1 = col(rlo), max(col(rhi), col(rlo) + 1)
+        cells = [" "] * width
+        for i in range(c0, c1 + 1):
+            cells[i] = "█"
+        if rmid:
+            cells[col(rmid)] = "┃"
+        bar = Text()
+        for i, ch in enumerate(cells):
+            if i == price_col:
+                bar.append("│", style="bold red")
+            elif ch == "█":
+                bar.append(ch, style="green" if i > price_col else "red")
+            elif ch == "┃":
+                bar.append(ch, style="bold white")
+            else:
+                bar.append(" ")
+        line = Text(f"{label:<22}", style="bold")
+        line.append_text(bar)
+        line.append(f"  {px(rlo)} – {px(rhi)}", style="dim")
+        console.print(line)
+    ruler = Text(" " * 22)
+    ruler.append(" " * price_col + "│", style="bold red")
+    ruler.append(f" current {px(snap.price)}", style="bold red")
+    console.print(ruler)
 
 
 # ---------------------------------------------------------------------------

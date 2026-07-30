@@ -33,6 +33,9 @@ def parse_args(argv=None) -> argparse.Namespace:
                    help="Print every assumption used (audit mode)")
     p.add_argument("--no-cache", action="store_true",
                    help="Ignore the 24h local cache and re-pull data")
+    p.add_argument("--mc", type=int, default=4000, metavar="DRAWS",
+                   help="Monte Carlo draws for the DCF (0 disables; "
+                        "default 4000)")
     # DCF overrides
     d = p.add_argument_group("DCF overrides")
     d.add_argument("--growth", type=float, default=None,
@@ -66,7 +69,7 @@ def main(argv=None) -> int:
 
     from data import fetch_company
     import report
-    from dcf import ForecastAssumptions, run_dcf
+    from dcf import ForecastAssumptions, run_dcf, run_monte_carlo
     from lbo import LBOAssumptions, run_lbo
     from comps import run_comps
 
@@ -124,9 +127,16 @@ def main(argv=None) -> int:
         except Exception as e:
             errors.append(f"Comps: {e}")
 
+    mc_res = None
+    if dcf_res and "dcf" in want and args.mc > 0:
+        with console.status(f"[cyan]Running {args.mc:,} Monte Carlo draws..."):
+            mc_res = run_monte_carlo(snap, dcf_res, draws=args.mc)
+
     if dcf_res and "dcf" in want:
         report.print_forecast(dcf_res, snap)
         report.print_dcf(dcf_res, snap)
+        if mc_res:
+            report.print_monte_carlo(mc_res, snap)
     if lbo_res:
         report.print_lbo(lbo_res, snap)
     if comps_res:
@@ -135,6 +145,8 @@ def main(argv=None) -> int:
     for e in errors:
         console.print(f"[bold red]Skipped —[/bold red] {e}")
 
+    report.print_football_field(snap, dcf_res if "dcf" in want else None,
+                                comps_res, mc_res)
     tri = report.triangulate(snap, dcf_res if "dcf" in want else None,
                              comps_res, lbo_res)
     if args.model == "all" or len(want) > 1:

@@ -186,3 +186,24 @@ class TestDebtSchedule:
             assert d.senior_end >= 0
             assert d.mezz_end >= 0
             assert d.cash_end >= 0
+
+
+# ---------------------------------------------------------------------------
+# Monte Carlo percentiles
+# ---------------------------------------------------------------------------
+
+from dcf import _percentile  # noqa: E402
+
+
+class TestPercentile:
+    def test_median_odd(self):
+        assert _percentile([1.0, 2.0, 3.0], 0.5) == pytest.approx(2.0)
+
+    def test_interpolation(self):
+        # P25 of [10, 20, 30, 40]: idx = 0.25*3 = 0.75 -> 10 + 0.75*10 = 17.5
+        assert _percentile([10.0, 20.0, 30.0, 40.0], 0.25) == pytest.approx(17.5)
+
+    def test_extremes(self):
+        vals = [5.0, 7.0, 11.0]
+        assert _percentile(vals, 0.0) == 5.0
+        assert _percentile(vals, 1.0) == 11.0
