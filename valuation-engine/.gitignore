@@ -1,0 +1,6 @@
+.venv/
+.cache/
+__pycache__/
+*.pyc
+*_valuation.xlsx
+.pytest_cache/
