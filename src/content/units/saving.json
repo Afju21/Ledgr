@@ -1,0 +1,447 @@
+{
+  "id": "saving",
+  "title": "Saving & Emergencies",
+  "description": "Building the cushion that turns a crisis into an inconvenience.",
+  "color": "#1E4D3B",
+  "lessons": [
+    {
+      "id": "why-save",
+      "title": "The Cushion",
+      "tagline": "Why the first $500 matters most",
+      "icon": "🛟",
+      "xpReward": 20,
+      "questions": [
+        {
+          "id": "ws-1",
+          "type": "multiple-choice",
+          "prompt": "What is an emergency fund actually for?",
+          "choices": [
+            "Surprise expenses that would otherwise become debt",
+            "Concert tickets when your favorite artist announces a tour",
+            "Investing in stocks at the right moment",
+            "Lending to friends"
+          ],
+          "correctIndex": 0,
+          "explanation": "A dead car battery, a cracked phone, an ER copay. Without savings, these go on a credit card or a payday loan — with savings, they're just a bad Tuesday."
+        },
+        {
+          "id": "ws-2",
+          "type": "true-false",
+          "prompt": "You need $10,000 saved before an emergency fund 'counts'.",
+          "answer": false,
+          "explanation": "The first $500 does the heaviest lifting — it covers most common emergencies. The classic '3–6 months of expenses' is a later goal, not the entry fee."
+        },
+        {
+          "id": "ws-3",
+          "type": "numeric",
+          "prompt": "About 4 in 10 Americans can't cover a $400 emergency in cash. If you save $50 a month, how many months until YOU can?",
+          "answer": 8,
+          "placeholder": "0",
+          "explanation": "$400 ÷ $50 = 8 months. Eight months of small, boring transfers puts you ahead of nearly half the country."
+        },
+        {
+          "id": "ws-4",
+          "type": "scenario",
+          "situation": "Your car needs a $350 repair. You have $600 saved for emergencies.",
+          "prompt": "What do you do?",
+          "choices": [
+            "Use the fund — this is exactly what it's for — then rebuild it",
+            "Put the repair on a credit card to protect your savings",
+            "Take a payday loan so the fund stays untouched",
+            "Skip the repair and hope"
+          ],
+          "correctIndex": 0,
+          "explanation": "Spending the fund on a real emergency isn't failure — it's the fund working. Cards and payday loans charge interest; your own savings charge nothing."
+        },
+        {
+          "id": "ws-5",
+          "type": "multiple-choice",
+          "prompt": "Which of these is NOT an emergency?",
+          "choices": [
+            "Urgent dental work",
+            "Your hours got cut and rent is short",
+            "A limited-time sneaker drop",
+            "Your laptop died and you need it for work"
+          ],
+          "correctIndex": 2,
+          "explanation": "An emergency is unexpected, necessary, and time-sensitive — all three. A sale is only one of those, on a good day."
+        },
+        {
+          "id": "ws-6",
+          "type": "true-false",
+          "prompt": "Keeping your emergency fund in the same account you spend from is a good idea.",
+          "answer": false,
+          "explanation": "Money you can see next to your spending balance gets spent. A separate account adds just enough friction to keep the cushion intact."
+        },
+        {
+          "id": "ws-7",
+          "type": "scenario",
+          "situation": "You get a $900 tax refund.",
+          "prompt": "What's the strongest first move if you have no savings?",
+          "choices": [
+            "Put most of it into an emergency fund, enjoy a little of it",
+            "Spend it — refunds are free money",
+            "Buy a scratch-off strategy: turn $900 into more",
+            "Lend it to a cousin who's good for it"
+          ],
+          "correctIndex": 0,
+          "explanation": "A refund is the easiest savings you'll ever make — it was never in your spending routine. Banking $700 and enjoying $200 builds the cushion without feeling like punishment."
+        }
+      ]
+    },
+    {
+      "id": "where-money-lives",
+      "title": "A Home for Savings",
+      "tagline": "Accounts, interest, and APY",
+      "icon": "🏛",
+      "xpReward": 20,
+      "questions": [
+        {
+          "id": "wml-1",
+          "type": "multiple-choice",
+          "prompt": "What does a savings account pay you?",
+          "choices": [
+            "Nothing — banks don't pay you",
+            "Interest — a percentage of your balance, for keeping money there",
+            "A monthly bonus if you don't withdraw",
+            "Stock dividends"
+          ],
+          "correctIndex": 1,
+          "explanation": "Banks pay interest because they use deposits to make loans. Your money literally earns while it sits — the rate is called APY."
+        },
+        {
+          "id": "wml-2",
+          "type": "multiple-choice",
+          "prompt": "A big national bank offers 0.01% APY. A high-yield savings account (HYSA) offers 4%. What's the difference on $1,000 over a year?",
+          "choices": [
+            "About the same",
+            "Roughly $40 vs. 10 cents",
+            "The HYSA is riskier, so it depends",
+            "$400 vs. $1"
+          ],
+          "correctIndex": 1,
+          "explanation": "4% of $1,000 is about $40; 0.01% is a dime. Same money, same insurance — just a different bank. HYSAs are the rare free lunch."
+        },
+        {
+          "id": "wml-3",
+          "type": "true-false",
+          "prompt": "If an FDIC-insured bank fails, your money (up to $250,000) is protected by the government.",
+          "answer": true,
+          "explanation": "FDIC insurance means a bank collapse doesn't take your savings with it. Always check for FDIC (banks) or NCUA (credit unions) before opening an account."
+        },
+        {
+          "id": "wml-4",
+          "type": "numeric",
+          "prompt": "You keep $2,000 in an HYSA earning 4% APY. Roughly how many dollars of interest is that in a year?",
+          "answer": 80,
+          "unit": "$",
+          "placeholder": "0",
+          "explanation": "$2,000 × 0.04 = $80 — for doing nothing. Not life-changing, but it's a free tank of gas every few months."
+        },
+        {
+          "id": "wml-5",
+          "type": "scenario",
+          "situation": "A check-cashing store near you charges 3% to cash paychecks. Your coworker uses it every week for his $700 checks.",
+          "prompt": "What is that habit costing him a year (52 weeks)?",
+          "choices": [
+            "About $20 — basically nothing",
+            "Around $1,090 — more than a month's groceries",
+            "Nothing, since he avoids bank fees",
+            "About $100"
+          ],
+          "correctIndex": 1,
+          "explanation": "$700 × 3% = $21 a week, × 52 = $1,092 a year. A free checking account with direct deposit costs $0. Check cashers are the most expensive 'convenience' in the neighborhood."
+        },
+        {
+          "id": "wml-6",
+          "type": "true-false",
+          "prompt": "Credit unions are nonprofit and often have better rates and lower fees than big banks.",
+          "answer": true,
+          "explanation": "Credit unions are owned by their members, not shareholders. Same insurance (NCUA), often friendlier terms — worth comparing when you choose where your money lives."
+        },
+        {
+          "id": "wml-7",
+          "type": "multiple-choice",
+          "prompt": "Where should an emergency fund live?",
+          "choices": [
+            "Cash under the mattress",
+            "A separate savings account you can reach in a day or two",
+            "The stock market, for growth",
+            "A 5-year certificate of deposit"
+          ],
+          "correctIndex": 1,
+          "explanation": "Emergencies need money that's safe and reachable fast. Stocks can be down 20% the week you need them; cash at home earns nothing and can vanish. An HYSA hits the balance."
+        }
+      ]
+    },
+    {
+      "id": "automatic-saving",
+      "title": "Pay Yourself First",
+      "tagline": "Make saving the default, not the leftover",
+      "icon": "⚙️",
+      "xpReward": 20,
+      "questions": [
+        {
+          "id": "as-1",
+          "type": "multiple-choice",
+          "prompt": "What does 'pay yourself first' mean?",
+          "choices": [
+            "Buy something nice on payday",
+            "Move money to savings the moment you're paid — before any spending",
+            "Pay your bills before your rent",
+            "Take out cash weekly"
+          ],
+          "correctIndex": 1,
+          "explanation": "Savings that wait until the end of the month rarely survive. Savings that leave on payday never get the chance to be spent."
+        },
+        {
+          "id": "as-2",
+          "type": "true-false",
+          "prompt": "Willpower is the main ingredient of successful saving.",
+          "answer": false,
+          "explanation": "Systems beat willpower. An automatic transfer succeeds every payday regardless of your mood, your week, or what's on sale."
+        },
+        {
+          "id": "as-3",
+          "type": "scenario",
+          "situation": "You get paid every other Friday. You want to save $100 a month but keep 'forgetting'.",
+          "prompt": "What's the fix?",
+          "choices": [
+            "Set a $50 automatic transfer for each payday",
+            "Promise yourself to remember this time",
+            "Save $100 whenever there's money left over",
+            "Wait until you earn more"
+          ],
+          "correctIndex": 0,
+          "explanation": "Two paydays, $50 each, automatic. The transfer happens before you're awake. 'Leftover' saving fails because there's rarely a leftover."
+        },
+        {
+          "id": "as-4",
+          "type": "numeric",
+          "prompt": "You set an automatic $40 transfer every payday, and you're paid every two weeks (26 paydays a year). How much is saved in a year?",
+          "answer": 1040,
+          "unit": "$",
+          "placeholder": "0",
+          "explanation": "$40 × 26 = $1,040 — your first thousand, built out of transfers small enough that you barely feel them."
+        },
+        {
+          "id": "as-5",
+          "type": "multiple-choice",
+          "prompt": "Your job offers direct deposit into two accounts. How can that help you save?",
+          "choices": [
+            "It can't — it's just paperwork",
+            "Send a slice of every check straight to savings; it never touches checking",
+            "It doubles your paycheck",
+            "It avoids taxes"
+          ],
+          "correctIndex": 1,
+          "explanation": "Splitting your direct deposit is the strongest version of paying yourself first — the money is saved before it ever looks spendable."
+        },
+        {
+          "id": "as-6",
+          "type": "true-false",
+          "prompt": "If money is tight, saving $10 a paycheck is pointless.",
+          "answer": false,
+          "explanation": "$10 a paycheck is $260 a year — most of a $400 emergency. And the habit matters more than the amount: raises can grow a habit, but they can't create one."
+        },
+        {
+          "id": "as-7",
+          "type": "scenario",
+          "situation": "You just got a $2/hour raise — about $160 more per month after taxes.",
+          "prompt": "What's the move that future-you will thank you for?",
+          "choices": [
+            "Raise your automatic savings before the new money becomes normal",
+            "Upgrade your car — you earned it",
+            "Keep everything the same and see what happens",
+            "Add three subscriptions"
+          ],
+          "correctIndex": 0,
+          "explanation": "Lifestyle creep eats raises silently. Capturing even half of a raise before you get used to it is the easiest saving you'll ever do."
+        }
+      ]
+    },
+    {
+      "id": "sinking-funds",
+      "title": "Seeing It Coming",
+      "tagline": "Sinking funds for expenses you can predict",
+      "icon": "📅",
+      "xpReward": 20,
+      "questions": [
+        {
+          "id": "sf-1",
+          "type": "multiple-choice",
+          "prompt": "Car registration, holiday gifts, a friend's wedding — what do these have in common?",
+          "choices": [
+            "They're emergencies",
+            "They're predictable, so you can save for them in advance",
+            "They're optional",
+            "They're tax-deductible"
+          ],
+          "correctIndex": 1,
+          "explanation": "None of these should surprise you — the dates are known months out. A 'sinking fund' is saving a little monthly for a known future expense."
+        },
+        {
+          "id": "sf-2",
+          "type": "numeric",
+          "prompt": "December gifts usually cost you about $300. Starting in June (6 months out), how much should you set aside monthly?",
+          "answer": 50,
+          "unit": "$",
+          "placeholder": "0",
+          "explanation": "$300 ÷ 6 = $50 a month. Same holiday, zero January credit card hangover."
+        },
+        {
+          "id": "sf-3",
+          "type": "true-false",
+          "prompt": "Using your emergency fund for predictable expenses like car registration is fine.",
+          "answer": false,
+          "explanation": "Predictable isn't an emergency. Every predictable expense that raids the cushion leaves you exposed when a real surprise lands. Separate the jobs."
+        },
+        {
+          "id": "sf-4",
+          "type": "scenario",
+          "situation": "Your phone is three years old and slowing down. A decent replacement runs about $400. It still works — for now.",
+          "prompt": "What's the strongest play?",
+          "choices": [
+            "Start a $35/month phone fund now, replace it on your terms",
+            "Finance a $1,200 flagship at the store when it dies",
+            "Wait for it to die, then panic",
+            "Buy now on a credit card since it's inevitable"
+          ],
+          "correctIndex": 0,
+          "explanation": "The phone's death is predictable — which makes it a sinking fund, not an emergency. Saving ahead means you shop calm instead of desperate, and desperation is expensive."
+        },
+        {
+          "id": "sf-5",
+          "type": "multiple-choice",
+          "prompt": "What's the real advantage of sinking funds?",
+          "choices": [
+            "They earn more interest than other savings",
+            "They turn big scary bills into small boring ones",
+            "Banks require them",
+            "They're tax-free"
+          ],
+          "correctIndex": 1,
+          "explanation": "A $600 insurance bill is a crisis in one month and a shrug at $50 across twelve. The expense doesn't change — the experience does."
+        },
+        {
+          "id": "sf-6",
+          "type": "numeric",
+          "prompt": "Car insurance is $480 twice a year. How much per month should the car-insurance fund collect?",
+          "answer": 80,
+          "unit": "$",
+          "placeholder": "0",
+          "explanation": "$480 every 6 months is $80 a month. When the bill lands, the money is already waiting for it."
+        },
+        {
+          "id": "sf-7",
+          "type": "true-false",
+          "prompt": "You need a separate bank account for every sinking fund.",
+          "answer": false,
+          "explanation": "One savings account and a note of what's earmarked ('$150 phone, $200 gifts') works fine. Some banks offer labeled 'buckets' — nice, but a notes app does the job."
+        }
+      ]
+    },
+    {
+      "id": "the-emergency",
+      "title": "The Emergency",
+      "tagline": "A bad month, survived on paper first",
+      "icon": "⚡",
+      "xpReward": 40,
+      "isBoss": true,
+      "questions": [
+        {
+          "id": "em-1",
+          "type": "scenario",
+          "situation": "Tasha, 26, takes home $2,100 a month. She has $650 saved. Monday: her car — how she gets to work — needs a $480 repair.",
+          "prompt": "What should she do?",
+          "choices": [
+            "Pay from savings, then rebuild the fund starting next paycheck",
+            "Payday loan — protect the savings at all costs",
+            "Put it on a card at 27% APR and pay minimums",
+            "Quit the job to avoid the commute"
+          ],
+          "correctIndex": 0,
+          "explanation": "The car gets her to income — it's a textbook emergency. $650 covers it with $170 left. The fund did its job; now its next job is refilling."
+        },
+        {
+          "id": "em-2",
+          "type": "numeric",
+          "prompt": "After the $480 repair, Tasha has $170 left in her fund. She can save $85 a month. How many months to get back to $650?",
+          "answer": 6,
+          "placeholder": "0",
+          "explanation": "She needs $480 back; $480 ÷ $85 ≈ 5.6, so about 6 months of steady transfers. Rebuilding is slower than spending — that's normal, not failure."
+        },
+        {
+          "id": "em-3",
+          "type": "scenario",
+          "situation": "Same week, Tasha's friends plan a $200 birthday weekend. She'd usually say yes without thinking.",
+          "prompt": "With her fund freshly drained, what's the honest move?",
+          "choices": [
+            "Go, but scale it — join for the dinner ($40), skip the hotel",
+            "Charge the whole weekend — you only live once",
+            "Ghost the group chat entirely",
+            "Take the $200 from next month's rent"
+          ],
+          "correctIndex": 0,
+          "explanation": "Real budgets bend without breaking relationships. Showing up smaller beats disappearing — and beats paying interest on a party for the next six months."
+        },
+        {
+          "id": "em-4",
+          "type": "true-false",
+          "prompt": "Because Tasha had savings, this emergency cost her exactly $480. Without savings, a payday loan could have made it $600 or more.",
+          "answer": true,
+          "explanation": "Payday loans routinely run 300–400% APR; rolling one over twice can add $120+ in fees on a $480 loan. Savings don't just cover emergencies — they cap their price."
+        },
+        {
+          "id": "em-5",
+          "type": "multiple-choice",
+          "prompt": "Tasha's coworker says: 'Emergency funds are pointless — something always comes and empties them.'",
+          "choices": [
+            "He's right — why bother",
+            "He's describing the fund working exactly as designed",
+            "He's right, but only for people with cars",
+            "Emergencies stop happening once you save"
+          ],
+          "correctIndex": 1,
+          "explanation": "The fund's whole purpose is to be emptied by emergencies instead of your rent money or a lender. It's not a trophy — it's armor that takes the hits for you."
+        },
+        {
+          "id": "em-6",
+          "type": "numeric",
+          "prompt": "Tasha decides her next cushion target is one month of take-home pay. What's the target, in dollars?",
+          "answer": 2100,
+          "unit": "$",
+          "placeholder": "0",
+          "explanation": "One month of take-home ($2,100) covers a lost job for a few weeks, a big repair, or both a car and a dentist in the same cursed month. That's the next milestone after $500."
+        },
+        {
+          "id": "em-7",
+          "type": "scenario",
+          "situation": "Three months later: Tasha's hours get cut for the season. Take-home drops to $1,700. Her bills total $1,850.",
+          "prompt": "First move?",
+          "choices": [
+            "Adjust immediately: pause wants, trim the $150 gap, let savings absorb what's left",
+            "Change nothing — savings will cover it indefinitely",
+            "Ignore it until a bill bounces",
+            "Payday loan to keep lifestyle identical"
+          ],
+          "correctIndex": 0,
+          "explanation": "Savings buy time to adjust — they aren't a substitute for adjusting. Closing most of the gap with cuts and letting the fund cover the remainder stretches the cushion until hours return."
+        },
+        {
+          "id": "em-8",
+          "type": "multiple-choice",
+          "prompt": "The single biggest lesson of this chapter?",
+          "choices": [
+            "Savings are for people with money to spare",
+            "A small, automatic, separate cushion changes the price of every crisis",
+            "Emergencies can be avoided with planning",
+            "Interest rates don't matter"
+          ],
+          "correctIndex": 1,
+          "explanation": "Small: $500 covers most surprises. Automatic: transfers beat willpower. Separate: unseen money survives. That combination is what turns disasters into inconveniences."
+        }
+      ]
+    }
+  ]
+}

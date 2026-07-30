@@ -1,0 +1,447 @@
+{
+  "id": "credit",
+  "title": "Credit & Debt",
+  "description": "The invisible score that prices your life — and how to make it work for you.",
+  "color": "#A98C4B",
+  "lessons": [
+    {
+      "id": "what-is-credit",
+      "title": "The Invisible Résumé",
+      "tagline": "What a credit score actually is",
+      "icon": "📋",
+      "xpReward": 20,
+      "questions": [
+        {
+          "id": "wic-1",
+          "type": "multiple-choice",
+          "prompt": "What is a credit score, really?",
+          "choices": [
+            "A grade on how rich you are",
+            "A track record of whether you pay borrowed money back on time",
+            "A government ID number",
+            "A measure of your salary"
+          ],
+          "correctIndex": 1,
+          "explanation": "It's a repayment track record, not a wealth score. A cashier who always pays on time can outscore a lawyer who doesn't."
+        },
+        {
+          "id": "wic-2",
+          "type": "multiple-choice",
+          "prompt": "Which of these can a credit score affect?",
+          "choices": [
+            "Apartment applications",
+            "Car insurance rates in most states",
+            "Phone financing and some job checks",
+            "All of the above"
+          ],
+          "correctIndex": 3,
+          "explanation": "That's why it matters even if you never want a loan. Landlords, insurers, utilities, and phone carriers all quietly check it — the score prices far more than credit cards."
+        },
+        {
+          "id": "wic-3",
+          "type": "true-false",
+          "prompt": "Checking your own credit score lowers it.",
+          "answer": false,
+          "explanation": "Checking your own score is a 'soft pull' — harmless, always. Only 'hard pulls' from actual credit applications can trim a few points, briefly."
+        },
+        {
+          "id": "wic-4",
+          "type": "multiple-choice",
+          "prompt": "Scores run roughly 300–850. What's generally considered a 'good' FICO score?",
+          "choices": ["Anything above 400", "Around 500", "670 and up", "Only 850 counts"],
+          "correctIndex": 2,
+          "explanation": "670+ is 'good', 740+ is 'very good'. Below ~580 is where doors start closing — or opening only at painful interest rates."
+        },
+        {
+          "id": "wic-5",
+          "type": "scenario",
+          "situation": "Two people finance the same $15,000 used car for 5 years. Devon's score is 750; his rate is 6%. Marcus's score is 580; his rate is 15%.",
+          "prompt": "Roughly how much more will Marcus pay over the loan?",
+          "choices": [
+            "About the same — rates barely matter",
+            "Around $4,000 more",
+            "About $200 more",
+            "Marcus can't get a car at all"
+          ],
+          "correctIndex": 1,
+          "explanation": "Same car, same job, roughly $4,000 difference in interest. A credit score is a price tag on everything you borrow — that's why it's worth building deliberately."
+        },
+        {
+          "id": "wic-6",
+          "type": "true-false",
+          "prompt": "You're entitled to see your full credit reports for free every week at AnnualCreditReport.com.",
+          "answer": true,
+          "explanation": "That's the official, government-mandated site — not a trial that bills you later. Checking your report catches errors and identity theft early; about 1 in 4 reports contain an error."
+        },
+        {
+          "id": "wic-7",
+          "type": "multiple-choice",
+          "prompt": "You've never borrowed anything. Your credit file is empty. That means…",
+          "choices": [
+            "You have a perfect score",
+            "You're 'credit invisible' — lenders can't price you, so many just say no",
+            "You'll be fine forever without one",
+            "Your score starts at 850 and falls"
+          ],
+          "correctIndex": 1,
+          "explanation": "No history reads as unknown risk. It's fixable — a secured card or becoming an authorized user starts the file. The next lessons cover how, safely."
+        }
+      ]
+    },
+    {
+      "id": "credit-cards",
+      "title": "The Card, Tamed",
+      "tagline": "Using credit without being used by it",
+      "icon": "💳",
+      "xpReward": 20,
+      "questions": [
+        {
+          "id": "cc-1",
+          "type": "multiple-choice",
+          "prompt": "What's the one rule that makes a credit card safe?",
+          "choices": [
+            "Pay the statement balance in full, every month",
+            "Always pay the minimum on time",
+            "Keep it maxed to show you use it",
+            "Only use it for emergencies"
+          ],
+          "correctIndex": 0,
+          "explanation": "Paid in full monthly, a card charges you nothing and builds your score. Carry a balance and 25%+ APR starts eating — the entire card business model is hoping you carry."
+        },
+        {
+          "id": "cc-2",
+          "type": "true-false",
+          "prompt": "If you pay your full statement balance by the due date, you pay zero interest on purchases.",
+          "answer": true,
+          "explanation": "That's the grace period. Full balance by the due date = the bank lent you money for free and paid your score a compliment."
+        },
+        {
+          "id": "cc-3",
+          "type": "numeric",
+          "prompt": "Your card's limit is $1,000. Experts suggest keeping usage under 30% of the limit. What's the most you'd want showing as a balance?",
+          "answer": 300,
+          "unit": "$",
+          "placeholder": "0",
+          "explanation": "Under $300 on a $1,000 limit. 'Utilization' — how much of your limit you're using — is a big score factor; lower reads as being in control."
+        },
+        {
+          "id": "cc-4",
+          "type": "scenario",
+          "situation": "Your statement says: balance $600, minimum payment $25. Money's fine this month.",
+          "prompt": "What do you pay?",
+          "choices": [
+            "$600 — the full balance",
+            "$25 — that's what they're asking for",
+            "$100 — a solid compromise",
+            "Nothing until they call"
+          ],
+          "correctIndex": 0,
+          "explanation": "The minimum is not a suggestion of what's wise — it's the least they can legally ask while interest compounds. At $25/month, that $600 takes years and costs hundreds extra."
+        },
+        {
+          "id": "cc-5",
+          "type": "multiple-choice",
+          "prompt": "What's a secured credit card?",
+          "choices": [
+            "A card with extra fraud protection",
+            "A starter card backed by your own refundable deposit — the standard way to build credit from zero",
+            "A card locked to one store",
+            "A debit card with a logo"
+          ],
+          "correctIndex": 1,
+          "explanation": "You deposit (say) $200, get a $200 limit, use it lightly, pay in full. After months of on-time history, you graduate to a regular card and the deposit comes back."
+        },
+        {
+          "id": "cc-6",
+          "type": "true-false",
+          "prompt": "Buying a $6 coffee on a credit card and paying it off builds credit just as well as carrying a big balance.",
+          "answer": true,
+          "explanation": "Better, actually. The score rewards on-time payments and low utilization — not interest paid. Anyone who says 'carry a balance to build credit' is repeating a myth that costs money."
+        },
+        {
+          "id": "cc-7",
+          "type": "scenario",
+          "situation": "A store clerk offers 20% off today's $180 purchase if you open their store card right now.",
+          "prompt": "What's the catch-aware answer?",
+          "choices": [
+            "Decline unless you'd already planned a card — a hard pull and a 30% APR card for $36 off is rarely a deal",
+            "Always take free money",
+            "Open it and cancel tomorrow",
+            "Open five store cards for five discounts"
+          ],
+          "correctIndex": 0,
+          "explanation": "Store cards run hot APRs and each application is a hard pull. $36 off once doesn't outweigh an impulse account you didn't plan — cards should be chosen, not upsold at a register."
+        }
+      ]
+    },
+    {
+      "id": "score-anatomy",
+      "title": "How the Score Works",
+      "tagline": "The five levers, ranked",
+      "icon": "⚖️",
+      "xpReward": 20,
+      "questions": [
+        {
+          "id": "sa-1",
+          "type": "multiple-choice",
+          "prompt": "What's the single biggest factor in your credit score (about 35%)?",
+          "choices": [
+            "Payment history — paying on time, every time",
+            "Your income",
+            "How many cards you have",
+            "Your age"
+          ],
+          "correctIndex": 0,
+          "explanation": "On-time payments are 35% of the score. One payment 30+ days late can drop a good score by 60–100 points and linger for years. Autopay the minimum as a floor — always."
+        },
+        {
+          "id": "sa-2",
+          "type": "multiple-choice",
+          "prompt": "The second biggest factor (about 30%) is utilization. What is it?",
+          "choices": [
+            "How often you use the card",
+            "The share of your credit limits you're currently using",
+            "How many stores accept your card",
+            "Your total debt in dollars"
+          ],
+          "correctIndex": 1,
+          "explanation": "Balances ÷ limits. $300 owed on $1,000 of limits = 30%. Lower is better; under 10% is where scores shine. It resets monthly — no long-term memory."
+        },
+        {
+          "id": "sa-3",
+          "type": "true-false",
+          "prompt": "Closing your oldest credit card can hurt your score.",
+          "answer": true,
+          "explanation": "Age of accounts matters (~15%), and closing a card also shrinks your total limit — raising utilization. An old, fee-free card is usually worth keeping open with a small recurring charge."
+        },
+        {
+          "id": "sa-4",
+          "type": "numeric",
+          "prompt": "You owe $200 across cards with $2,000 in total limits. What's your utilization percentage?",
+          "answer": 10,
+          "unit": "%",
+          "placeholder": "0",
+          "explanation": "200 ÷ 2,000 = 10% — right at the sweet spot. Scores treat single-digit utilization as the mark of someone who borrows by choice, not necessity."
+        },
+        {
+          "id": "sa-5",
+          "type": "scenario",
+          "situation": "Jordan, 19, has no credit. Her mom (perfect payment history) offers to add her as an authorized user on a 12-year-old card.",
+          "prompt": "What does this do for Jordan?",
+          "choices": [
+            "Nothing — scores aren't transferable",
+            "The card's age and payment history can appear on Jordan's file, giving her a running start",
+            "It risks her mom's score if Jordan does nothing",
+            "It's illegal"
+          ],
+          "correctIndex": 1,
+          "explanation": "Authorized-user status is the classic family head start — the account's clean history reports to Jordan's file. (Choose the sponsor wisely: their late payments would arrive too.)"
+        },
+        {
+          "id": "sa-6",
+          "type": "true-false",
+          "prompt": "Applying for several loans and cards in one month looks great — it shows lenders want you.",
+          "answer": false,
+          "explanation": "A burst of hard inquiries reads as scrambling for money. Space applications out. (Exception: multiple auto or mortgage inquiries within ~2 weeks count as one — rate shopping is expected.)"
+        },
+        {
+          "id": "sa-7",
+          "type": "scenario",
+          "situation": "Sam's score is 640. He wants 700+ within a year for an apartment.",
+          "prompt": "Which plan actually moves the needle?",
+          "choices": [
+            "Autopay everything on time, pay balances down below 10%, open nothing new",
+            "Close all his cards to look debt-free",
+            "Pay a company $500 to 'fix' the score",
+            "Max a card, then pay it off dramatically"
+          ],
+          "correctIndex": 0,
+          "explanation": "On-time payments + low utilization + patience is the entire recipe; 60+ points in a year is realistic. 'Credit repair' companies can't do anything you can't do free — disputing errors is free."
+        }
+      ]
+    },
+    {
+      "id": "debt-traps",
+      "title": "Traps & Escapes",
+      "tagline": "Payday loans, BNPL, and the way out",
+      "icon": "🪤",
+      "xpReward": 20,
+      "questions": [
+        {
+          "id": "dt-1",
+          "type": "multiple-choice",
+          "prompt": "A payday loan charges $15 per $100 borrowed for two weeks. As an annual rate (APR), that's roughly…",
+          "choices": ["15%", "About 40%", "Nearly 400%", "It's fee-based, so there's no APR"],
+          "correctIndex": 2,
+          "explanation": "$15 per $100 per two weeks compounds to ~390% APR. The average borrower rolls the loan over multiple times — the model is built on the rollover, not the loan."
+        },
+        {
+          "id": "dt-2",
+          "type": "true-false",
+          "prompt": "Buy Now Pay Later ('4 easy payments') is harmless because there's no interest.",
+          "answer": false,
+          "explanation": "The danger isn't interest — it's stacking. Four purchases in a month means 16 future payments colliding with rent. Late fees hit, and BNPL debts increasingly report to credit bureaus."
+        },
+        {
+          "id": "dt-3",
+          "type": "scenario",
+          "situation": "Rent-to-own store: a $900 TV for 'just $25/week for 104 weeks'.",
+          "prompt": "What's the real price of that TV?",
+          "choices": [
+            "$900 — same, just spread out",
+            "$2,600 — nearly triple the sticker",
+            "$1,000 with fees",
+            "Free after two years"
+          ],
+          "correctIndex": 1,
+          "explanation": "$25 × 104 = $2,600 for a $900 TV. Rent-to-own is one of the most expensive ways to buy anything. A $25/week sinking fund buys the same TV outright in 9 months."
+        },
+        {
+          "id": "dt-4",
+          "type": "multiple-choice",
+          "prompt": "A friend asks you to cosign their car loan. Cosigning means…",
+          "choices": [
+            "You're a character reference",
+            "You owe the full debt if they miss payments — and their misses hit your credit",
+            "You get part ownership of the car",
+            "Nothing unless the car is repossessed"
+          ],
+          "correctIndex": 1,
+          "explanation": "A cosigner is a full co-owner of the debt with none of the car. Lenders demanded a cosigner precisely because they doubt the borrower. Decline unless you can absorb the whole loan."
+        },
+        {
+          "id": "dt-5",
+          "type": "numeric",
+          "prompt": "You owe $500 on a payday loan and roll it over 4 times at $75 per rollover. How many dollars in fees is that — before repaying the $500 itself?",
+          "answer": 300,
+          "unit": "$",
+          "placeholder": "0",
+          "explanation": "4 × $75 = $300 in fees on a $500 loan — 60% gone to fees, principal untouched. This spiral is the product. If you're in one, many credit unions offer small 'payday alternative loans' at ~28% to break it."
+        },
+        {
+          "id": "dt-6",
+          "type": "multiple-choice",
+          "prompt": "You have three debts. Mathematically, which one do you attack first with extra payments?",
+          "choices": [
+            "The one with the highest interest rate",
+            "The biggest balance",
+            "The oldest one",
+            "All equally"
+          ],
+          "correctIndex": 0,
+          "explanation": "Highest APR first ('avalanche') saves the most money. If you need motivation, smallest-balance-first ('snowball') gives quicker wins — the best method is the one you'll stick with."
+        },
+        {
+          "id": "dt-7",
+          "type": "true-false",
+          "prompt": "If you can't pay a bill, calling the company before the due date can often get you a payment plan, a waived fee, or a delayed date.",
+          "answer": true,
+          "explanation": "Hospitals, utilities, and even card issuers negotiate constantly — with people who call ahead. Silence gets late fees and collections; a five-minute call is the cheapest financial tool that exists."
+        }
+      ]
+    },
+    {
+      "id": "credit-gauntlet",
+      "title": "The Gauntlet",
+      "tagline": "Six months of credit decisions, compressed",
+      "icon": "🏛",
+      "xpReward": 40,
+      "isBoss": true,
+      "questions": [
+        {
+          "id": "cg-1",
+          "type": "scenario",
+          "situation": "Maya, 23, is credit invisible. She has $300 spare and steady income, and wants a real credit file within a year.",
+          "prompt": "Her opening move?",
+          "choices": [
+            "A $200 secured card used for gas, paid in full on autopay",
+            "Five store cards in one weekend for the discounts",
+            "A payday loan — repaying it builds credit",
+            "Wait for credit to develop naturally"
+          ],
+          "correctIndex": 0,
+          "explanation": "Secured card + one small recurring charge + autopay-in-full = a clean 12-month history on rails. Payday loans don't report positive history, and five hard pulls at once reads as distress."
+        },
+        {
+          "id": "cg-2",
+          "type": "numeric",
+          "prompt": "Maya's secured card has a $200 limit. To keep utilization at 10%, what's the highest balance she should let report, in dollars?",
+          "answer": 20,
+          "unit": "$",
+          "placeholder": "0",
+          "explanation": "10% of $200 is $20 — a tank of gas, paid off monthly. Tiny numbers, real score. Utilization math doesn't care that the card is small."
+        },
+        {
+          "id": "cg-3",
+          "type": "scenario",
+          "situation": "Month 4: Maya's coworker is short on rent and asks her to cosign a $3,000 personal loan. 'You won't pay a cent — it's just a signature.'",
+          "prompt": "What does Maya say?",
+          "choices": [
+            "No — kindly, firmly, maybe with help finding alternatives",
+            "Yes — friends help friends",
+            "Yes, but only verbally agreeing to half",
+            "Yes, if he promises to be careful"
+          ],
+          "correctIndex": 0,
+          "explanation": "'Just a signature' is the full $3,000 plus his payment history landing on her four-month-old credit file. One missed payment by him could erase her whole year of building."
+        },
+        {
+          "id": "cg-4",
+          "type": "scenario",
+          "situation": "Month 6: Maya's phone dies. The carrier offers a $1,100 flagship at $0 down. A solid $350 phone is available outright — she has $400 in her phone fund.",
+          "prompt": "Which choice serves the credit-building year?",
+          "choices": [
+            "Buy the $350 phone in cash; keep the card history clean and utilization low",
+            "Finance the $1,100 — payments build credit anyway",
+            "Put $1,100 on the secured card somehow",
+            "Payday loan for the flagship"
+          ],
+          "correctIndex": 0,
+          "explanation": "Financed phones are debt with a camera. Her sinking fund exists for exactly this; the secured card keeps quietly building history while she pays cash for real life."
+        },
+        {
+          "id": "cg-5",
+          "type": "true-false",
+          "prompt": "Month 8: Maya checks her free credit report and finds a collections account that isn't hers. She can dispute it herself, for free, and the bureau must investigate.",
+          "answer": true,
+          "explanation": "Disputes are free at all three bureaus and they must respond, usually within 30 days. No 'repair company' required — errors like this are common and fixable."
+        },
+        {
+          "id": "cg-6",
+          "type": "multiple-choice",
+          "prompt": "Month 10: an 18% APR 'pre-approved' card offer arrives with a $2,000 limit and no annual fee. Maya's secured card is 10 months old. What's the reasoning?",
+          "choices": [
+            "Accepting can help: one hard pull, but more total limit (lower utilization) and a second on-time account",
+            "Never open a second card",
+            "Accept and immediately max it — limits are for using",
+            "Accept five offers at once to compound the benefit"
+          ],
+          "correctIndex": 0,
+          "explanation": "A planned, fee-free upgrade at the right time is how files grow. The APR barely matters when she pays in full. One considered yes ≠ the register upsell she declined — timing and intent are the difference."
+        },
+        {
+          "id": "cg-7",
+          "type": "numeric",
+          "prompt": "Month 12: Maya's file shows 12 months of perfect payments. Her score lands near 700. If a 700 score gets her the 6% car loan instead of 15% someday, saving about $70 a month on the payment — how much is that a year?",
+          "answer": 840,
+          "unit": "$",
+          "placeholder": "0",
+          "explanation": "$70 × 12 = $840 a year, every year of the loan — earned by a gas tank on autopay. Good credit is the quietest raise you'll ever give yourself."
+        },
+        {
+          "id": "cg-8",
+          "type": "multiple-choice",
+          "prompt": "The chapter's core idea?",
+          "choices": [
+            "Credit is a trap and should be avoided entirely",
+            "Credit is a tool: fed small, paid in full, and never signed away — it prices your whole life down",
+            "Credit only matters for the wealthy",
+            "Scores are random"
+          ],
+          "correctIndex": 1,
+          "explanation": "Avoiding credit leaves you invisible; abusing it leaves you drained. The narrow path — tiny balances, full payments, deliberate accounts — is boring, and boring is what 700+ is made of."
+        }
+      ]
+    }
+  ]
+}

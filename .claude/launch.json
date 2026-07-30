@@ -1,0 +1,15 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "expo-web",
+      "runtimeExecutable": "/Users/ayushwatve/.local/node/bin/npx",
+      "runtimeArgs": ["expo", "start", "--web", "--port", "8081", "--clear"],
+      "port": 8081,
+      "env": {
+        "PATH": "/Users/ayushwatve/.local/node/bin:/usr/bin:/bin:/usr/sbin:/sbin",
+        "EXPO_NO_TELEMETRY": "1"
+      }
+    }
+  ]
+}

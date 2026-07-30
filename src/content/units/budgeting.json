@@ -1,0 +1,487 @@
+{
+  "id": "budgeting",
+  "title": "Budgeting Basics",
+  "description": "Where your money goes — and how to tell it where to go instead.",
+  "color": "#58CC02",
+  "lessons": [
+    {
+      "id": "needs-vs-wants",
+      "title": "Needs vs. Wants",
+      "tagline": "Phone bill vs. DoorDash",
+      "icon": "🛒",
+      "xpReward": 20,
+      "questions": [
+        {
+          "id": "nvw-1",
+          "type": "multiple-choice",
+          "prompt": "Which of these is a NEED?",
+          "choices": [
+            "Netflix subscription",
+            "Rent",
+            "New AirPods",
+            "Concert tickets"
+          ],
+          "correctIndex": 1,
+          "explanation": "A need is something you can't safely live without — housing, groceries, transport to work. Everything else is a want, even when it feels essential."
+        },
+        {
+          "id": "nvw-2",
+          "type": "true-false",
+          "prompt": "Your phone bill counts as a need.",
+          "answer": true,
+          "explanation": "In 2026, yes — you need a phone for work, banking, and basically everything. The $1,200 flagship upgrade, though? That part's a want."
+        },
+        {
+          "id": "nvw-3",
+          "type": "scenario",
+          "situation": "You're at the grocery store with $60 for the week.",
+          "prompt": "What goes in the cart first?",
+          "choices": [
+            "Snacks and energy drinks — fuel for the week",
+            "Basics for actual meals: rice, eggs, chicken, veggies",
+            "Whatever's on sale, even if you won't use it",
+            "One nice steak, figure out the rest later"
+          ],
+          "correctIndex": 1,
+          "explanation": "Cover full meals first, then add extras with whatever's left. Sale items only save money if you were going to buy them anyway."
+        },
+        {
+          "id": "nvw-4",
+          "type": "multiple-choice",
+          "prompt": "Which of these is a WANT dressed up as a need?",
+          "choices": [
+            "Bus pass to get to work",
+            "Groceries",
+            "DoorDash because you're too tired to cook",
+            "Electric bill"
+          ],
+          "correctIndex": 2,
+          "explanation": "Food is a need. Delivery is a want — you're paying $12–18 extra in fees and markup for the same calories. It's fine sometimes, just call it what it is."
+        },
+        {
+          "id": "nvw-5",
+          "type": "true-false",
+          "prompt": "If you use something every day, that automatically makes it a need.",
+          "answer": false,
+          "explanation": "Daily use ≠ need. You might scroll TikTok every day, but a phone plan upgrade for more data is still a want. Needs are about survival and earning, not habit."
+        },
+        {
+          "id": "nvw-6",
+          "type": "numeric",
+          "prompt": "You spend $15 on delivery 4 times a week. How much is that per month (4 weeks)?",
+          "answer": 240,
+          "unit": "$",
+          "placeholder": "0",
+          "explanation": "$15 × 4 × 4 = $240/month. Not saying never — but that's a car payment's worth of convenience fees."
+        },
+        {
+          "id": "nvw-7",
+          "type": "scenario",
+          "situation": "Your friends are going out Friday. You've got $40 left until payday on Wednesday.",
+          "prompt": "What's the smart move?",
+          "choices": [
+            "Go and put the night on a credit card",
+            "Go, set a $20 limit, and keep $20 for emergencies",
+            "Stay home forever, fun is a scam",
+            "Borrow $50 from a friend"
+          ],
+          "correctIndex": 1,
+          "explanation": "Budgeting isn't about never having fun — it's about deciding the limit BEFORE you're out. $20 for the night, $20 as backup, zero debt."
+        },
+        {
+          "id": "nvw-8",
+          "type": "multiple-choice",
+          "prompt": "Why do wants feel like needs in the moment?",
+          "choices": [
+            "Because stores and apps are designed to make them feel urgent",
+            "Because they actually are needs",
+            "Because money isn't real",
+            "Because budgeting is impossible"
+          ],
+          "correctIndex": 0,
+          "explanation": "Limited drops, countdown timers, 'only 2 left' — urgency is manufactured. If it's still a good idea in 24 hours, it might be worth it."
+        }
+      ]
+    },
+    {
+      "id": "paycheck-anatomy",
+      "title": "Where Your Money Goes",
+      "tagline": "Gross vs. net, decoded",
+      "icon": "💵",
+      "xpReward": 20,
+      "questions": [
+        {
+          "id": "pay-1",
+          "type": "multiple-choice",
+          "prompt": "Your job pays \"$18/hour\" but your check looks smaller. Why?",
+          "choices": [
+            "The bank takes a cut",
+            "Taxes and deductions come out before you get paid",
+            "Payroll made a mistake",
+            "Your boss is skimming"
+          ],
+          "correctIndex": 1,
+          "explanation": "That $18/hr is your GROSS pay. Taxes, Social Security, and Medicare come out first. What lands in your account is your NET (take-home) pay."
+        },
+        {
+          "id": "pay-2",
+          "type": "true-false",
+          "prompt": "Gross pay is the amount that actually hits your bank account.",
+          "answer": false,
+          "explanation": "Flip it: gross is before deductions, net is what you actually get. Always budget with your NET number."
+        },
+        {
+          "id": "pay-3",
+          "type": "numeric",
+          "prompt": "You work 40 hours at $18/hour. What's your gross pay for the week?",
+          "answer": 720,
+          "unit": "$",
+          "placeholder": "0",
+          "explanation": "40 × $18 = $720 gross. Your take-home will be less — usually 75–85% of gross depending on your state and deductions."
+        },
+        {
+          "id": "pay-4",
+          "type": "multiple-choice",
+          "prompt": "What is FICA on your pay stub?",
+          "choices": [
+            "A bank fee",
+            "Social Security + Medicare taxes",
+            "Your health insurance",
+            "A retirement bonus"
+          ],
+          "correctIndex": 1,
+          "explanation": "FICA is 7.65% of your check — 6.2% Social Security, 1.45% Medicare. It funds benefits you can collect later. Not optional, but not wasted either."
+        },
+        {
+          "id": "pay-5",
+          "type": "scenario",
+          "situation": "New job offer: $20/hr. Your budget is built on your current $17/hr take-home.",
+          "prompt": "How should you plan around the new pay?",
+          "choices": [
+            "Assume the full $20/hr lands in your account",
+            "Estimate the new take-home (~80% of gross) and budget on that",
+            "Don't change anything until the first check arrives",
+            "Immediately upgrade your apartment"
+          ],
+          "correctIndex": 1,
+          "explanation": "Estimate ~80% of gross for take-home and budget on that. Option 3 isn't wrong either — but estimating lets you plan ahead instead of guessing."
+        },
+        {
+          "id": "pay-6",
+          "type": "true-false",
+          "prompt": "If taxes were withheld from your checks, you might get some back by filing a tax return.",
+          "answer": true,
+          "explanation": "Withholding is an estimate. File a return (free tools exist if you made under ~$84k) and you may get a refund — skipping it is donating money to the IRS."
+        },
+        {
+          "id": "pay-7",
+          "type": "numeric",
+          "prompt": "Your gross pay is $2,000/month and your take-home is $1,600. What percent are you actually keeping?",
+          "answer": 80,
+          "unit": "%",
+          "placeholder": "0",
+          "explanation": "1,600 ÷ 2,000 = 80%. Knowing your real percentage makes every 'how much would I take home?' question easy math."
+        },
+        {
+          "id": "pay-8",
+          "type": "multiple-choice",
+          "prompt": "Getting paid in cash 'under the table' means…",
+          "choices": [
+            "Free money, no downsides",
+            "No taxes now, but no proof of income for apartments, loans, or unemployment",
+            "It's always illegal for you",
+            "You earn Social Security credit anyway"
+          ],
+          "correctIndex": 1,
+          "explanation": "No pay stubs means landlords and lenders can't verify your income, and you're not building Social Security or unemployment eligibility. It costs more than it looks."
+        }
+      ]
+    },
+    {
+      "id": "fifty-thirty-twenty",
+      "title": "The 50/30/20 Rule",
+      "tagline": "One rule, three buckets",
+      "icon": "🪣",
+      "xpReward": 20,
+      "questions": [
+        {
+          "id": "532-1",
+          "type": "multiple-choice",
+          "prompt": "In the 50/30/20 rule, what does the 50 stand for?",
+          "choices": [
+            "50% to savings",
+            "50% of take-home pay for needs",
+            "50% for fun",
+            "$50 a week for groceries"
+          ],
+          "correctIndex": 1,
+          "explanation": "50% needs, 30% wants, 20% savings/debt. It's a starting point, not a law — the point is giving every dollar a job."
+        },
+        {
+          "id": "532-2",
+          "type": "numeric",
+          "prompt": "Take-home pay: $2,000/month. Using 50/30/20, how much goes to NEEDS?",
+          "answer": 1000,
+          "unit": "$",
+          "placeholder": "0",
+          "explanation": "50% of $2,000 = $1,000 for rent, groceries, transport, phone, utilities — combined."
+        },
+        {
+          "id": "532-3",
+          "type": "numeric",
+          "prompt": "Same $2,000 take-home. How much goes to SAVINGS or paying off debt?",
+          "answer": 400,
+          "unit": "$",
+          "placeholder": "0",
+          "explanation": "20% of $2,000 = $400. If that feels impossible right now, start with ANY amount — $25/month is infinitely more than $0."
+        },
+        {
+          "id": "532-4",
+          "type": "true-false",
+          "prompt": "If your rent alone eats 50% of your take-home, the rule is broken and budgeting won't work for you.",
+          "answer": false,
+          "explanation": "High rent is reality for a lot of people. The rule flexes — maybe you're at 60/25/15 for now. A budget that reflects your real life beats a 'perfect' one you can't follow."
+        },
+        {
+          "id": "532-5",
+          "type": "scenario",
+          "situation": "You take home $1,800/month. Rent is $900, other needs are $350. That's $1,250 — about 70% on needs.",
+          "prompt": "What's the most realistic next move?",
+          "choices": [
+            "Give up on saving until you earn more",
+            "Adjust the split: cover needs, keep wants lean, save what you can — even $50",
+            "Put wants on a credit card to force the 30%",
+            "Move out of state immediately"
+          ],
+          "correctIndex": 1,
+          "explanation": "The percentages serve you, not the other way around. Saving $50–100/month while squeezed still builds the habit and an emergency cushion."
+        },
+        {
+          "id": "532-6",
+          "type": "multiple-choice",
+          "prompt": "Which expense is the easiest to miscategorize?",
+          "choices": [
+            "Rent (obviously a need)",
+            "Groceries vs. eating out — food feels like one category but it's two",
+            "Electric bill",
+            "Bus pass"
+          ],
+          "correctIndex": 1,
+          "explanation": "Groceries = need. Restaurants, delivery, coffee runs = wants. Lumping them together is the #1 way budgets quietly fall apart."
+        },
+        {
+          "id": "532-7",
+          "type": "numeric",
+          "prompt": "Take-home is $2,400/month. What's the 30% wants budget?",
+          "answer": 720,
+          "unit": "$",
+          "placeholder": "0",
+          "explanation": "30% of $2,400 = $720/month for going out, subscriptions, shopping, hobbies — guilt-free, because it's planned."
+        },
+        {
+          "id": "532-8",
+          "type": "true-false",
+          "prompt": "The 20% savings bucket can also go toward paying off credit card debt.",
+          "answer": true,
+          "explanation": "Paying down a 25% APR card IS saving — it's a guaranteed 25% return. Usually: small emergency fund first, then attack high-interest debt."
+        }
+      ]
+    },
+    {
+      "id": "first-budget",
+      "title": "Your First Budget",
+      "tagline": "Build one for Maya",
+      "icon": "📝",
+      "xpReward": 20,
+      "questions": [
+        {
+          "id": "fb-1",
+          "type": "multiple-choice",
+          "prompt": "Meet Maya, 22. She takes home $2,000/month from her warehouse job. What's step one of her budget?",
+          "choices": [
+            "Pick a budgeting app with the best reviews",
+            "List her fixed bills: rent, phone, transit, insurance",
+            "Set a savings goal of $1,000/month",
+            "Cancel every subscription"
+          ],
+          "correctIndex": 1,
+          "explanation": "Fixed bills first — they're the same every month and non-negotiable. Maya's: rent $850, phone $45, transit $65, insurance $90. That's $1,050 spoken for."
+        },
+        {
+          "id": "fb-2",
+          "type": "numeric",
+          "prompt": "Maya takes home $2,000. Fixed bills are $1,050. How much is left for everything else?",
+          "answer": 950,
+          "unit": "$",
+          "placeholder": "0",
+          "explanation": "$2,000 − $1,050 = $950 for groceries, fun, and savings. This leftover number is where budgeting actually happens."
+        },
+        {
+          "id": "fb-3",
+          "type": "scenario",
+          "situation": "Maya budgets $300 for groceries but keeps hitting $400 by month-end.",
+          "prompt": "What should she do?",
+          "choices": [
+            "Keep the $300 budget and feel bad every month",
+            "Change the budget to $400 and cut $100 somewhere flexible",
+            "Stop tracking groceries, it's too annoying",
+            "Skip meals the last week of the month"
+          ],
+          "correctIndex": 1,
+          "explanation": "A budget you keep breaking isn't a discipline problem — it's a bad estimate. Update the number to reality, then trim where it actually hurts less."
+        },
+        {
+          "id": "fb-4",
+          "type": "true-false",
+          "prompt": "A budget has to track every single dollar perfectly or it's useless.",
+          "answer": false,
+          "explanation": "Perfect is the enemy of done. Even a rough plan — bills, food, fun, save — puts you ahead of most people. Accuracy improves with practice."
+        },
+        {
+          "id": "fb-5",
+          "type": "multiple-choice",
+          "prompt": "Maya wants to save for a $600 car repair fund. She can spare $75/month. When should the transfer happen?",
+          "choices": [
+            "Whenever she remembers",
+            "At the end of the month, if anything's left",
+            "Right when her paycheck lands — automatic",
+            "Only in months with no fun spending"
+          ],
+          "correctIndex": 2,
+          "explanation": "Pay yourself FIRST. Money that leaves on payday never gets spent by accident. 'Whatever's left over' is how $0 gets saved."
+        },
+        {
+          "id": "fb-6",
+          "type": "numeric",
+          "prompt": "Saving $75/month, how many months until Maya hits her $600 goal?",
+          "answer": 8,
+          "placeholder": "0",
+          "explanation": "$600 ÷ $75 = 8 months. Naming the goal and the date makes it real — 'saving' is vague, 'car fund by March' is a plan."
+        },
+        {
+          "id": "fb-7",
+          "type": "scenario",
+          "situation": "Mid-month, Maya's hours get cut and her next check will be $250 short.",
+          "prompt": "First move?",
+          "choices": [
+            "Ignore it and hope",
+            "Recheck the budget now: pause wants, protect rent/food/transport",
+            "Put $250 on a payday loan",
+            "Cancel her phone plan"
+          ],
+          "correctIndex": 1,
+          "explanation": "A budget's superpower is early warning. Adjusting the moment income changes — needs protected, wants paused — beats scrambling on rent day. Payday loans (400%+ APR) make a bad month worse."
+        },
+        {
+          "id": "fb-8",
+          "type": "true-false",
+          "prompt": "Maya should review and adjust her budget about once a month.",
+          "answer": true,
+          "explanation": "A 15-minute monthly check-in — what worked, what didn't, what's coming — keeps the budget alive. Set it and forget it is for crockpots, not budgets."
+        }
+      ]
+    },
+    {
+      "id": "budget-rescue",
+      "title": "Budget Rescue",
+      "tagline": "Everything, put to the test",
+      "icon": "🏆",
+      "xpReward": 40,
+      "isBoss": true,
+      "questions": [
+        {
+          "id": "boss-1",
+          "type": "scenario",
+          "situation": "Devon, 24, takes home $2,200/month. Rent $1,000, car $280, insurance $120, phone $50, groceries ~$350. He's got $47 in savings and just got invited on a $300 weekend trip next month.",
+          "prompt": "Can Devon afford the trip?",
+          "choices": [
+            "Yes — he has $400 left over each month, if he plans for it now",
+            "No — never spend on fun with low savings",
+            "Yes — put it on a card and deal with it later",
+            "Only if he skips rent"
+          ],
+          "correctIndex": 0,
+          "explanation": "$2,200 − $1,800 in bills = $400/month flexible. Planning one month ahead makes the trip a budgeted want, not a debt. Low savings is a flag — but 'no fun ever' budgets get abandoned."
+        },
+        {
+          "id": "boss-2",
+          "type": "numeric",
+          "prompt": "Devon's bills total $1,800 on $2,200 take-home. What percent of his income goes to bills?",
+          "answer": 82,
+          "unit": "%",
+          "placeholder": "0",
+          "explanation": "1,800 ÷ 2,200 ≈ 82%. Higher than the 'ideal' 50% — which is exactly why he needs a plan for the other 18%, not vibes."
+        },
+        {
+          "id": "boss-3",
+          "type": "scenario",
+          "situation": "Devon's check hits Friday. By Sunday he's spent $180 on the weekend and can't say on what.",
+          "prompt": "What's the fix for payday weekend leaks?",
+          "choices": [
+            "Move savings + bill money out automatically on payday, spend what's truly left",
+            "Just try harder to remember",
+            "Stop going out on weekends permanently",
+            "Get paid in cash instead"
+          ],
+          "correctIndex": 0,
+          "explanation": "Willpower loses to a full checking account every time. Automate the important money out on payday — then the balance you see is genuinely spendable."
+        },
+        {
+          "id": "boss-4",
+          "type": "multiple-choice",
+          "prompt": "Devon's gross pay is $2,750 but he budgets with $2,200. Why is that the right number?",
+          "choices": [
+            "It's his net take-home — the money that actually arrives",
+            "He's being pessimistic",
+            "Gross pay is fake",
+            "His employer rounds down"
+          ],
+          "correctIndex": 0,
+          "explanation": "Budgets run on net, not gross. The $550 difference is taxes and FICA — money that was never yours to spend."
+        },
+        {
+          "id": "boss-5",
+          "type": "true-false",
+          "prompt": "Since Devon only has $47 saved, one surprise car repair could force him into debt.",
+          "answer": true,
+          "explanation": "That's the whole case for an emergency fund. Even $500 saved turns a crisis into an inconvenience. It's the first goal that matters more than any other."
+        },
+        {
+          "id": "boss-6",
+          "type": "numeric",
+          "prompt": "Devon commits $100/month to an emergency fund. How many months to reach $500?",
+          "answer": 5,
+          "placeholder": "0",
+          "explanation": "$500 ÷ $100 = 5 months. Five months from now, a dead battery or ER copay stops being a catastrophe."
+        },
+        {
+          "id": "boss-7",
+          "type": "scenario",
+          "situation": "Trip month arrives. Devon saved his $300, but his hours got cut $150 this check.",
+          "prompt": "Best move?",
+          "choices": [
+            "Take the trip, skip the phone bill",
+            "Downsize the plan: go, but cap spending at $150 and keep bills covered",
+            "Rage-quit budgeting, it never works",
+            "Payday loan to cover the gap"
+          ],
+          "correctIndex": 1,
+          "explanation": "Budgets bend so they don't break. Needs stay covered, the want shrinks instead of disappearing. That flexibility is the skill — you've got it now."
+        },
+        {
+          "id": "boss-8",
+          "type": "multiple-choice",
+          "prompt": "What's the single biggest idea from this whole unit?",
+          "choices": [
+            "Never spend money on anything fun",
+            "Give every dollar a job before the month starts",
+            "Budgeting only works if you earn a lot",
+            "Apps do the work for you"
+          ],
+          "correctIndex": 1,
+          "explanation": "That's it. Needs covered, wants planned, savings automatic — decided in advance, adjusted monthly. You just finished Budgeting Basics."
+        }
+      ]
+    }
+  ]
+}

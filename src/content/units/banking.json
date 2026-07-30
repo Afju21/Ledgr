@@ -1,0 +1,456 @@
+{
+  "id": "banking",
+  "title": "Banking & Paychecks",
+  "description": "Keeping every dollar you earn — from the bank, the fees, and the fine print.",
+  "color": "#54604F",
+  "lessons": [
+    {
+      "id": "accounts-101",
+      "title": "Your Money's Address",
+      "tagline": "Checking, savings, and choosing a bank",
+      "icon": "🏦",
+      "xpReward": 20,
+      "questions": [
+        {
+          "id": "ac-1",
+          "type": "multiple-choice",
+          "prompt": "What's the practical difference between checking and savings?",
+          "choices": [
+            "Checking is for moving money daily; savings is for keeping it still",
+            "Checking earns more interest",
+            "Savings comes with a debit card by default",
+            "There is no difference"
+          ],
+          "correctIndex": 0,
+          "explanation": "Checking is the hub — paycheck in, bills and card out. Savings is the vault: fewer touches, some interest, and distance from impulse."
+        },
+        {
+          "id": "ac-2",
+          "type": "true-false",
+          "prompt": "Plenty of legitimate banks and credit unions offer checking accounts with no monthly fee and no minimum balance.",
+          "answer": true,
+          "explanation": "Free checking is common — online banks and credit unions especially. If yours charges $12/month for existing, that's $144 a year for nothing. Switching is paperwork, not betrayal."
+        },
+        {
+          "id": "ac-3",
+          "type": "numeric",
+          "prompt": "A bank charges a $12 monthly 'maintenance' fee. How many dollars is that per year?",
+          "answer": 144,
+          "unit": "$",
+          "placeholder": "0",
+          "explanation": "$144 a year to hold your own money — while a fee-free account next door does the same job. Fees are a choice banks make; paying them is a choice you don't have to."
+        },
+        {
+          "id": "ac-4",
+          "type": "scenario",
+          "situation": "Luis, 19, gets his first job. His uncle says banks can't be trusted and cash under the mattress is safer.",
+          "prompt": "What's true?",
+          "choices": [
+            "An FDIC-insured account is safer than cash — fire, theft, and loss can't touch insured deposits",
+            "His uncle is right — banks fail all the time and take your money",
+            "Both are equally safe",
+            "Only credit unions are risky"
+          ],
+          "correctIndex": 0,
+          "explanation": "Insured deposits are guaranteed up to $250,000 even if the bank itself dies. Cash at home has no insurance, earns nothing, and can't receive direct deposit — which most jobs now expect."
+        },
+        {
+          "id": "ac-5",
+          "type": "multiple-choice",
+          "prompt": "Which feature matters MOST when picking your first checking account?",
+          "choices": [
+            "No monthly fee and no overdraft 'gotchas'",
+            "A fancy metal debit card",
+            "A famous brand name",
+            "The nearest branch has free coffee"
+          ],
+          "correctIndex": 0,
+          "explanation": "Fee structure is the whole game. A no-fee account with early direct deposit and free ATMs beats prestige branding every day of the month."
+        },
+        {
+          "id": "ac-6",
+          "type": "true-false",
+          "prompt": "Online-only banks are usually FDIC-insured, just like branch banks.",
+          "answer": true,
+          "explanation": "Most are — check for the FDIC name on their site. No branches often means better rates and fewer fees; the trade-off is depositing cash is more awkward."
+        },
+        {
+          "id": "ac-7",
+          "type": "scenario",
+          "situation": "A prepaid debit card at the corner store advertises 'no bank account needed!' It charges $3 to load, $2/month, and $2.50 per ATM withdrawal.",
+          "prompt": "Compared to a free checking account, this card is…",
+          "choices": [
+            "A fee machine dressed as convenience",
+            "A smart banking alternative",
+            "Cheaper in the long run",
+            "The only option without credit"
+          ],
+          "correctIndex": 0,
+          "explanation": "Checking accounts don't require good credit — almost anyone can open one. Prepaid cards mainly serve people who don't know that, one small fee at a time."
+        }
+      ]
+    },
+    {
+      "id": "fees-overdrafts",
+      "title": "Never Pay the Bank",
+      "tagline": "Overdrafts, ATM fees, and the art of $0",
+      "icon": "🧾",
+      "xpReward": 20,
+      "questions": [
+        {
+          "id": "fo-1",
+          "type": "multiple-choice",
+          "prompt": "What is an overdraft?",
+          "choices": [
+            "Spending more than your balance — the bank covers it, then charges a fee (often ~$35)",
+            "A type of savings account",
+            "Withdrawing at another bank's ATM",
+            "A bounced paycheck"
+          ],
+          "correctIndex": 0,
+          "explanation": "The bank 'helpfully' lets a $4 coffee go through on a $2 balance, then bills $35 for the favor. A $39 coffee is not a favor."
+        },
+        {
+          "id": "fo-2",
+          "type": "true-false",
+          "prompt": "You can tell your bank to simply decline debit card purchases when the money isn't there — making that kind of overdraft impossible.",
+          "answer": true,
+          "explanation": "Opting out of debit overdraft 'coverage' means the card just declines — briefly embarrassing, permanently free. For debit swipes, banks need your opt-IN to charge overdraft fees at all."
+        },
+        {
+          "id": "fo-3",
+          "type": "numeric",
+          "prompt": "Three small overdrafts in one bad week at $35 each. What's the total in fees?",
+          "answer": 105,
+          "unit": "$",
+          "placeholder": "0",
+          "explanation": "$105 — often triggered by a few dollars of shortfall. Banks historically re-ordered transactions to maximize exactly this. Low-balance alerts and opting out are the antidote."
+        },
+        {
+          "id": "fo-4",
+          "type": "scenario",
+          "situation": "It's the 28th. Rent autopays on the 1st, but your paycheck lands the 2nd. The account will briefly be short.",
+          "prompt": "Best move, today?",
+          "choices": [
+            "Call the landlord and bank now — shift the autopay date or arrange the gap before it happens",
+            "Let it overdraft — what's one fee",
+            "Ignore it; maybe the payment will be slow",
+            "Payday loan to bridge one day"
+          ],
+          "correctIndex": 0,
+          "explanation": "Timing gaps between pay dates and bill dates are fixable with one call — most billers will move a due date permanently. The expensive version of this problem is the ignored version."
+        },
+        {
+          "id": "fo-5",
+          "type": "multiple-choice",
+          "prompt": "Out-of-network ATM: $3 from the ATM owner + $2.50 from your own bank. How do you make this fee disappear forever?",
+          "choices": [
+            "Use your bank's ATM app/map, get cash back at grocery checkouts, or pick a bank that refunds ATM fees",
+            "Withdraw bigger amounts less often and accept it",
+            "Carry no cash ever",
+            "Complain at a branch"
+          ],
+          "correctIndex": 0,
+          "explanation": "$5.50 to touch your own $40 is a 14% tax. In-network ATMs, cash-back at registers ($0), and fee-refunding banks make it a tax you never pay again."
+        },
+        {
+          "id": "fo-6",
+          "type": "true-false",
+          "prompt": "If you're charged an overdraft or late fee once in a blue moon, calling and asking for a one-time waiver often works.",
+          "answer": true,
+          "explanation": "Banks waive millions in fees yearly — for customers who ask. 'I've been a customer two years, this is my first overdraft, can you reverse it?' succeeds more often than not. The call costs nothing."
+        },
+        {
+          "id": "fo-7",
+          "type": "scenario",
+          "situation": "Your bank app offers: low-balance alerts at $50, balance shown at login, and optional 'round-up' savings.",
+          "prompt": "Which habit prevents the most fees?",
+          "choices": [
+            "Turn on the $50 alert — it's an early-warning system for every fee at once",
+            "Check the balance manually when you remember",
+            "Round-ups — savings prevent overdrafts",
+            "None; apps are surveillance"
+          ],
+          "correctIndex": 0,
+          "explanation": "One push notification at $50 catches the overdraft three days before it happens, while there's still time to move money or pause spending. It's the highest-value setting in the app."
+        }
+      ]
+    },
+    {
+      "id": "paycheck-paperwork",
+      "title": "The Paperwork, Decoded",
+      "tagline": "W-4, W-2, pay stubs, direct deposit",
+      "icon": "🗂",
+      "xpReward": 20,
+      "questions": [
+        {
+          "id": "pp-1",
+          "type": "multiple-choice",
+          "prompt": "First day at a new job, they hand you a W-4. What is it?",
+          "choices": [
+            "The form that tells your employer how much tax to withhold from each check",
+            "Your employment contract",
+            "A background check",
+            "Your year-end tax summary"
+          ],
+          "correctIndex": 0,
+          "explanation": "The W-4 sets your withholding. Fill it accurately: too little withheld means a surprise tax bill in April; way too much means giving the IRS a free loan all year."
+        },
+        {
+          "id": "pp-2",
+          "type": "multiple-choice",
+          "prompt": "And the W-2 — what's that one?",
+          "choices": [
+            "The year-end form showing what you earned and what was withheld — you need it to file taxes",
+            "The same as a W-4",
+            "A weekly timesheet",
+            "A form only full-timers get"
+          ],
+          "correctIndex": 0,
+          "explanation": "Employers must send your W-2 by January 31. W-4 at the start (your instructions to them), W-2 at the end (their report on you). Freelance gigs send a 1099 instead — with no tax withheld at all."
+        },
+        {
+          "id": "pp-3",
+          "type": "true-false",
+          "prompt": "If taxes came out of your checks all year, filing a tax return is often how you get some of it back.",
+          "answer": true,
+          "explanation": "Withholding is an estimate; the return settles the difference. Most workers get refunds — and credits like the EITC can pay working people even more than they put in. Filing is free below ~$84k income."
+        },
+        {
+          "id": "pp-4",
+          "type": "scenario",
+          "situation": "Your pay stub shows: Gross $1,400 · Federal tax $118 · State tax $42 · FICA $107 · Net $1,133.",
+          "prompt": "Reading this stub, what should you actually verify each payday?",
+          "choices": [
+            "Hours × rate = gross, and that deductions look consistent with last stub",
+            "Nothing — payroll computers don't make mistakes",
+            "Just that money arrived",
+            "Only the net amount"
+          ],
+          "correctIndex": 0,
+          "explanation": "Stub-reading takes 30 seconds: right hours, right rate, deductions steady. Payroll errors are common and almost always in the company's favor until you catch them."
+        },
+        {
+          "id": "pp-5",
+          "type": "numeric",
+          "prompt": "That stub: gross $1,400, net $1,133. How many dollars went to taxes and deductions?",
+          "answer": 267,
+          "unit": "$",
+          "placeholder": "0",
+          "explanation": "$1,400 − $1,133 = $267, about 19%. Knowing your personal gross-to-net gap makes every job offer and raise instantly translatable into real money."
+        },
+        {
+          "id": "pp-6",
+          "type": "true-false",
+          "prompt": "A job paying you 'as a 1099 contractor' means no taxes are withheld — and you owe them yourself, including both halves of FICA.",
+          "answer": true,
+          "explanation": "1099 pay looks bigger because nothing's taken out — but you owe income tax PLUS ~15.3% self-employment tax. Rule of thumb: set aside 25–30% of every 1099 check, or April will hurt."
+        },
+        {
+          "id": "pp-7",
+          "type": "scenario",
+          "situation": "HR asks: paper check, or direct deposit — and direct deposit can split between accounts.",
+          "prompt": "The strongest setup?",
+          "choices": [
+            "Direct deposit: most to checking, a slice straight to savings",
+            "Paper checks — more control",
+            "All of it to savings",
+            "Whichever line is shorter"
+          ],
+          "correctIndex": 0,
+          "explanation": "Direct deposit lands faster (often a day or two early at some banks) and the split automates pay-yourself-first at the source. Paper checks add a trip, a wait, and sometimes a cashing fee."
+        }
+      ]
+    },
+    {
+      "id": "getting-paid-right",
+      "title": "Paid in Full",
+      "tagline": "Overtime, wage theft, and your receipts",
+      "icon": "🧭",
+      "xpReward": 20,
+      "questions": [
+        {
+          "id": "gp-1",
+          "type": "multiple-choice",
+          "prompt": "You're hourly and worked 46 hours this week. Federal law says hours over 40 are paid at…",
+          "choices": [
+            "Your normal rate",
+            "1.5× your rate — 'time and a half'",
+            "2× your rate",
+            "Whatever the manager decides"
+          ],
+          "correctIndex": 1,
+          "explanation": "Time and a half over 40 is federal law for most hourly workers. At $16/hr, those 6 overtime hours pay $24 each. 'We don't do overtime' is not a policy — it's a violation."
+        },
+        {
+          "id": "gp-2",
+          "type": "numeric",
+          "prompt": "$16/hour, 46 hours: 40 regular + 6 at time-and-a-half ($24). What's the gross for the week?",
+          "answer": 784,
+          "unit": "$",
+          "placeholder": "0",
+          "explanation": "(40 × $16) + (6 × $24) = $640 + $144 = $784. If the stub says $736 — 46 flat hours — that's $48 quietly missing. This is why you check."
+        },
+        {
+          "id": "gp-3",
+          "type": "true-false",
+          "prompt": "Wage theft — unpaid overtime, off-the-clock work, illegal deductions — costs US workers more each year than all robberies combined.",
+          "answer": true,
+          "explanation": "Billions per year, aimed mostly at hourly and young workers who don't know the rules. The defense is unglamorous: know your rate, track your hours, read your stub."
+        },
+        {
+          "id": "gp-4",
+          "type": "scenario",
+          "situation": "Your manager asks you to clock out, then finish closing duties — 'it's just 20 minutes'.",
+          "prompt": "What's true about those 20 minutes?",
+          "choices": [
+            "Work performed must be paid — off-the-clock work is illegal, and a record of it protects you",
+            "It's normal — everyone does it",
+            "It's fine if it's under 30 minutes",
+            "Refusing means you can be fired legally with no options"
+          ],
+          "correctIndex": 0,
+          "explanation": "All worked time is paid time, period. Keep your own log (photos of schedules, texts, times). Retaliation for wage complaints is itself illegal — and documented workers win these disputes."
+        },
+        {
+          "id": "gp-5",
+          "type": "multiple-choice",
+          "prompt": "Where can you actually report unpaid wages?",
+          "choices": [
+            "The Department of Labor (federal or state) — complaints are free, and many recover back pay",
+            "Nowhere; it's your word against theirs",
+            "Only through an expensive lawyer",
+            "The police"
+          ],
+          "correctIndex": 0,
+          "explanation": "The DOL's Wage and Hour Division exists for this, and state labor boards too. Workers recover hundreds of millions in back pay yearly. Your hours log is the evidence."
+        },
+        {
+          "id": "gp-6",
+          "type": "true-false",
+          "prompt": "In most US states, your employer is legally allowed to punish you for discussing your pay with coworkers.",
+          "answer": false,
+          "explanation": "Discussing wages is federally protected for most private-sector workers. Pay secrecy mainly protects underpayment — which is exactly why comparing notes is both legal and useful."
+        },
+        {
+          "id": "gp-7",
+          "type": "scenario",
+          "situation": "Two offers: Job A pays $17/hr but 'keeps tips for the house'. Job B pays $15/hr plus tips averaging $4/hr, on the books.",
+          "prompt": "Beyond the math, what's the red flag?",
+          "choices": [
+            "Job A taking tips — tip theft is illegal for management in the US, and it signals how they'll treat every paycheck",
+            "Job B's lower base rate",
+            "Nothing — both are normal",
+            "Tips being taxable"
+          ],
+          "correctIndex": 0,
+          "explanation": "Management keeping workers' tips is a federal violation — and a preview. An employer breaking wage law in the job posting will not improve after you're hired. ($19 on the books also beats $17 anyway.)"
+        }
+      ]
+    },
+    {
+      "id": "payday-problems",
+      "title": "Payday Problems",
+      "tagline": "One messy month, handled",
+      "icon": "🗝",
+      "xpReward": 40,
+      "isBoss": true,
+      "questions": [
+        {
+          "id": "pd-1",
+          "type": "scenario",
+          "situation": "Andre, 21, starts a warehouse job at $17/hr. Onboarding offers: direct deposit forms, a W-4, and an optional 'paycard' the temp agency promotes ($2.50/ATM fee).",
+          "prompt": "How does Andre set up his pay?",
+          "choices": [
+            "Direct deposit to his own free checking, with a $25/check split to savings; decline the paycard",
+            "The paycard — the recruiter recommended it",
+            "Paper checks cashed at the corner store",
+            "Whatever's fastest to sign"
+          ],
+          "correctIndex": 0,
+          "explanation": "Paycards profit the agency, not the worker. His own account plus an automatic split means saving starts on day one, invisibly — and every dollar arrives without a toll."
+        },
+        {
+          "id": "pd-2",
+          "type": "numeric",
+          "prompt": "First full week: 44 hours at $17/hr — 40 regular, 4 at time-and-a-half ($25.50). His stub says gross $748, paying 44 flat hours. How many dollars is he being shorted?",
+          "answer": 34,
+          "unit": "$",
+          "placeholder": "0",
+          "explanation": "Correct gross: (40 × $17) + (4 × $25.50) = $782. The stub's $748 is 44 flat hours. Difference: $34 — every overtime week, forever, unless he says something."
+        },
+        {
+          "id": "pd-3",
+          "type": "scenario",
+          "situation": "Andre spots the missing overtime. His coworker shrugs: 'They always do that. Not worth the drama.'",
+          "prompt": "Andre's best move?",
+          "choices": [
+            "Politely raise it with payroll in writing, keeping his own hours log — escalate to the state DOL if ignored",
+            "Let it go — $34 isn't worth conflict",
+            "Quit immediately",
+            "Post about it and hope"
+          ],
+          "correctIndex": 0,
+          "explanation": "Start friendly and written — most 'errors' get fixed fast once someone shows math. If not, the DOL complaint is free and retaliation is illegal. $34/week is $1,700+ a year: worth the email."
+        },
+        {
+          "id": "pd-4",
+          "type": "scenario",
+          "situation": "Week 3: Andre's rent autopay hits the day BEFORE payday, and his balance dips to -$4. The bank charged $35, then another $35 when his streaming subscription tried to bill.",
+          "prompt": "What's the full fix?",
+          "choices": [
+            "Call to waive the fees as a first-time customer, opt out of debit overdraft coverage, and move the rent date past payday",
+            "Pay the $70 and be more careful",
+            "Close the account in protest",
+            "Cancel rent autopay and pay in person forever"
+          ],
+          "correctIndex": 0,
+          "explanation": "Three moves, each free: the waiver call usually works once, the opt-out makes the second fee impossible, and one email to the landlord fixes the timing permanently. Systems, not vigilance."
+        },
+        {
+          "id": "pd-5",
+          "type": "true-false",
+          "prompt": "In January, Andre's W-2 shows $2,900 in federal withholding. Filing a return could return a chunk of that — and filing is free at his income.",
+          "answer": true,
+          "explanation": "IRS Free File and VITA volunteer sites cost nothing at his income. Between over-withholding and credits like the EITC, skipping the return would abandon real money he already earned."
+        },
+        {
+          "id": "pd-6",
+          "type": "scenario",
+          "situation": "Andre's aunt asks him to cash her paychecks through his account — 'her bank situation is complicated'. Separately, a coworker sells 'payroll advances' at $20 per $100.",
+          "prompt": "What do these have in common?",
+          "choices": [
+            "Both put his money and his account at risk — decline both, kindly",
+            "Both are normal favors",
+            "The advance is fine; the check cashing is not",
+            "Family obligations override banking rules"
+          ],
+          "correctIndex": 0,
+          "explanation": "Depositing others' checks makes their problems his account's problems (fraud holds, closures). And $20-per-$100 is a 500%+ APR payday loan wearing a friendly face. 'No' protects both relationships and rent."
+        },
+        {
+          "id": "pd-7",
+          "type": "numeric",
+          "prompt": "End of month tally: overtime recovered ($34), overdraft fees waived ($70), check-cashing avoided (~$22), and $100 auto-saved. Counting the fees and losses he dodged, how many dollars did paying attention protect this month?",
+          "answer": 126,
+          "unit": "$",
+          "placeholder": "0",
+          "explanation": "$34 + $70 + $22 = $126 kept — plus $100 saved on top. None of it required luck or extra shifts. Attention is the highest-paying part-time job Andre has."
+        },
+        {
+          "id": "pd-8",
+          "type": "multiple-choice",
+          "prompt": "The final idea of this journey?",
+          "choices": [
+            "Money mastery is dramatic and complicated",
+            "It's a handful of boring systems — checked stubs, automatic savings, zero fees, full payments — running quietly while you live",
+            "Only high earners can win",
+            "One perfect month fixes everything"
+          ],
+          "correctIndex": 1,
+          "explanation": "Every chapter was the same lesson wearing different clothes: decide once, automate it, check the receipts. That's the entire game — and now it's yours. The journey's first pass is complete."
+        }
+      ]
+    }
+  ]
+}
